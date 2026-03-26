@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="神秘水晶球占卜網站 — 點擊水晶球，揭曉你的今日運勢！工作、學業、愛情、金錢全方位分析。" />
+  <title>✨ 命運水晶球 — 今日運勢占卜</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 星空背景 -->
+  <canvas id="starfield"></canvas>
+
+  <div class="container">
+
+    <!-- 標題區 -->
+    <header class="header">
+      <span class="header__icon">🔮</span>
+      <h1 class="header__title">命運水晶球</h1>
+      <p class="header__subtitle">
+        凝視水晶球，讓宇宙為你揭曉今日運勢<br/>
+        點擊下方按鈕，開始你的占卜之旅 ✨
+      </p>
+    </header>
+
+    <!-- 主互動區 -->
+    <section class="card divination" id="divinationArea">
+      <p class="divination__prompt">🌙 點擊水晶球或按鈕開始占卜</p>
+
+      <div class="crystal-ball-wrapper">
+        <canvas id="crystalBall"></canvas>
+      </div>
+
+      <button class="btn-primary" id="divinationBtn">🔮 開始占卜</button>
+    </section>
+
+    <!-- 結果區 -->
+    <section class="card result" id="result">
+      <span class="result__badge">今日運勢</span>
+      <h2 class="result__type" id="resultType"></h2>
+      <span class="result__emoji" id="resultEmoji"></span>
+      <p class="result__description" id="resultDesc"></p>
+
+      <div class="aspects" id="aspectsGrid">
+        <!-- JS 動態注入 -->
+      </div>
+
+      <blockquote class="result__quote" id="resultQuote"></blockquote>
+
+      <button class="btn-secondary" id="retryBtn">🔄 再占卜一次</button>
+    </section>
+
+    <footer class="footer">命運水晶球 · 純屬娛樂</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
